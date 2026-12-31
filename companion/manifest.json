@@ -1,21 +1,27 @@
 {
-	"manifestVersion": 1,
+	"$schema": "../node_modules/@companion-module/base/assets/manifest.schema.json",
+	"type": "connection",
 	"id": "analogway-pls300",
-	"name": "Analog Way Pulse 300",
-	"shortname": "pulse",
-	"description": "Analog Way Pulse 300 plugin for Companion",
-	"version": "2.0.0",
+	"name": "analogway-pls300",
+	"shortname": "pls300",
+	"description": "Controls the Analog Way Pulse (PLS300) seamless switcher",
+	"version": "0.0.0",
 	"license": "MIT",
 	"repository": "git+https://github.com/bitfocus/companion-module-analogway-pls300.git",
 	"bugs": "https://github.com/bitfocus/companion-module-analogway-pls300/issues",
-	"author": "Tyler Krupa",
-	"maintainers": [{"name": "Tyler Krupa"}],
-	"manufacturer": "Analog Way",
-	"products": ["PLS 300"],
-	"keywords": ["Image Processing"],
+	"maintainers": [
+		{
+			"name": "Tyler Krupa"
+		}
+	],
 	"runtime": {
-		"type": "node18",
-		"entrypoint": "../analogway-pls300.js"
+		"type": "node26",
+		"api": "nodejs-ipc",
+		"apiVersion": "0.0.0",
+		"entrypoint": "../src/main.js"
 	},
-	"legacyIds": ["analogway-pls300"]
+	"legacyIds": [],
+	"manufacturer": "Analog Way",
+	"products": ["Pulse (PLS300)"],
+	"keywords": ["Video switcher", "Scaler"]
 }
